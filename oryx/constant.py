@@ -1,0 +1,7 @@
+K_COLL  = 0
+K_ABS   = 1
+K_TRACK = 2
+K_ALL   = 3
+
+FP_PRECISION = 1.e-10
+NONE = -99
